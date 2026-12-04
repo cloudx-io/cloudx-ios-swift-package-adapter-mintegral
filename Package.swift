@@ -26,8 +26,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CloudXMintegralAdapter",
-            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-mintegral/releases/download/binary/8010701.0.0/CloudXMintegralAdapter.xcframework.zip",
-            checksum: "dbc0b38739fcfc44304852d84ca6c7571ead54f631a0696afafd60fcbd61f577"
+            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-mintegral/releases/download/binary/8010702.0.0/CloudXMintegralAdapter.xcframework.zip",
+            checksum: "9ce92f4defc45275e6ceccc25d2822acf67efc248c5dc91ba40a9a240ff62e96"
         ),
         .target(
             name: "CloudXMintegralAdapterPackage",
