@@ -5,7 +5,7 @@ This repository distributes the Mintegral adapter for the CloudX iOS SDK.
 ## Requirements
 
 - iOS 13 or later
-- Xcode 15 or later
+- Xcode 26 or later (Mintegral Ad SDK 8.2.0 is built with Xcode 26)
 - CloudX Core 3.9.1 or later
 
 ## Installation
