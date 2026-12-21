@@ -8,7 +8,7 @@
 @implementation CloudXMintegralAdapterObjCTests
 
 - (void)testAdapterIsLinkedAndRegistered {
-    XCTAssertEqualObjects(CLXMintegralAdapterVersion, @"8.1.7.2");
+    XCTAssertEqualObjects(CLXMintegralAdapterVersion, @"8.2.0.0");
     XCTAssertNotNil(NSClassFromString(@"CLXMintegralInitializer"));
 }
 

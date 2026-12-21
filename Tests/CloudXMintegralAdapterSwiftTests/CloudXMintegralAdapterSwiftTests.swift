@@ -4,7 +4,7 @@ import XCTest
 
 final class CloudXMintegralAdapterSwiftTests: XCTestCase {
     func testAdapterIsLinkedAndRegistered() {
-        XCTAssertEqual(CLXMintegralAdapterVersion, "8.1.7.2")
+        XCTAssertEqual(CLXMintegralAdapterVersion, "8.2.0.0")
         XCTAssertNotNil(NSClassFromString("CLXMintegralInitializer"))
     }
 }

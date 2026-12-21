@@ -5,7 +5,7 @@ This repository distributes the Mintegral adapter for the CloudX iOS SDK.
 ## Requirements
 
 - iOS 13 or later
-- Xcode 15 or later
+- Xcode 26 or later (Mintegral Ad SDK 8.2.0 is built with Xcode 26)
 - CloudX Core 3.9.1 or later
 
 ## Installation
@@ -24,6 +24,7 @@ flag to retain the adapter registration code.
 
 | Package version | CloudX adapter | Mintegral Ad SDK |
 | --- | --- | --- |
+| `8020000.0.0` | `8.2.0.0` | `8.2.0` |
 | `8010702.0.0` | `8.1.7.2` | `8.1.7` |
 | `8010701.0.0` | `8.1.7.1` | `8.1.7` |
 | `8010700.0.0` | `8.1.7.0` | `8.1.7` |
