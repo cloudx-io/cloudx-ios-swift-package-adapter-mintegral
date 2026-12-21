@@ -20,14 +20,14 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/Mintegral-official/MintegralAdSDK-Swift-Package.git",
-            exact: "8.1.7"
+            exact: "8.2.0"
         ),
     ],
     targets: [
         .binaryTarget(
             name: "CloudXMintegralAdapter",
-            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-mintegral/releases/download/binary/8010702.0.0/CloudXMintegralAdapter.xcframework.zip",
-            checksum: "9ce92f4defc45275e6ceccc25d2822acf67efc248c5dc91ba40a9a240ff62e96"
+            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-mintegral/releases/download/binary/8020000.0.0/CloudXMintegralAdapter.xcframework.zip",
+            checksum: "56c9284aa7a0bc4b1f9f920a3804daa57945f168a59a50f02b2511f6c03fe63d"
         ),
         .target(
             name: "CloudXMintegralAdapterPackage",

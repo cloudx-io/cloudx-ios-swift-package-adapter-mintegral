@@ -24,6 +24,7 @@ flag to retain the adapter registration code.
 
 | Package version | CloudX adapter | Mintegral Ad SDK |
 | --- | --- | --- |
+| `8020000.0.0` | `8.2.0.0` | `8.2.0` |
 | `8010702.0.0` | `8.1.7.2` | `8.1.7` |
 | `8010701.0.0` | `8.1.7.1` | `8.1.7` |
 | `8010700.0.0` | `8.1.7.0` | `8.1.7` |
